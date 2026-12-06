@@ -5,7 +5,7 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/O7vDevidi0Q",
   "short": true,
   "published": "2026-12-06T14:00:15+00:00",
-  "views": 22
+  "views": 24
  },
  {
   "id": "GAMySU7xYKs",
@@ -21,7 +21,7 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
   "short": true,
   "published": "2026-12-06T09:00:11+00:00",
-  "views": 130
+  "views": 131
  },
  {
   "id": "7ZNqrf5NprE",
@@ -45,6 +45,6 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/ZMkrRJ80MQs",
   "short": true,
   "published": "2026-12-05T14:00:03+00:00",
-  "views": 100
+  "views": 77
  }
 ];
