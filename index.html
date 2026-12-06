@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ไอ เอฟ | ช่องทางติดตามทั้งหมด</title>
+<meta name="description" content="ไอ เอฟ คลิปไวรัล เกมดัง การ์ตูนฮีโร่บ้านนอก ติดตามได้ทุกช่องทางที่นี่">
+<meta property="og:title" content="ไอ เอฟ | ช่องทางติดตามทั้งหมด">
+<meta property="og:description" content="คลิปไวรัล • เกมดัง • การ์ตูนฮีโร่บ้านนอก">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#e8401c">
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --a: #ff3d1f; --b: #ff8a00; --c: #ffd21f; --ink: #1a0b06; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Kanit', sans-serif; color: #fff; min-height: 100vh; overflow-x: hidden;
+    background: radial-gradient(120% 80% at 50% 0%, #ff6a1a 0%, #e8401c 35%, #8c1408 75%, #3a0702 100%); background-attachment: fixed; }
+  .rings { position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background: repeating-radial-gradient(circle at 50% 18%, rgba(255,255,255,.10) 0 2px, transparent 2px 46px); animation: pulse 8s linear infinite; }
+  @keyframes pulse { from { background-size: 100% 100%; } 50% { background-size: 108% 108%; } to { background-size: 100% 100%; } }
+  .dots span { position: fixed; border-radius: 50%; background: rgba(255,230,120,.5); z-index: 0; animation: rise linear infinite; }
+  @keyframes rise { from { transform: translateY(110vh); opacity: 0; } 15% { opacity: 1; } to { transform: translateY(-10vh); opacity: 0; } }
+  main { position: relative; z-index: 1; width: min(460px, 92vw); margin: 0 auto; padding: 48px 0 40px; text-align: center; }
+  .avatar { width: 150px; height: 150px; margin: 0 auto 16px; border-radius: 50%; position: relative; }
+  .avatar::before { content: ''; position: absolute; inset: -8px; border-radius: 50%; background: conic-gradient(var(--c), var(--a), var(--b), var(--c)); animation: spin 6s linear infinite; filter: blur(.5px); }
+  .avatar::after { content: ''; position: absolute; inset: -20px; border-radius: 50%; border: 2px solid rgba(255,255,255,.25); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .avatar img { position: relative; width: 100%; height: 100%; border-radius: 50%; border: 5px solid var(--ink); object-fit: cover; }
+  h1 { font-weight: 800; font-size: 52px; line-height: 1; letter-spacing: 1px; text-shadow: 0 4px 0 var(--ink), 0 0 24px rgba(0,0,0,.35); -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; }
+  h1 b { color: var(--c); }
+  .tag { display: inline-block; margin-top: 12px; padding: 6px 16px; border-radius: 999px; background: var(--ink); font-weight: 600; font-size: 15px; }
+  .sub { margin-top: 10px; font-size: 15px; opacity: .92; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; margin: 30px 2px 12px; font-weight: 600; }
+  .head small { opacity: .75; font-weight: 400; }
+  a.card { display: flex; align-items: center; gap: 14px; padding: 12px 12px 12px 12px; margin-bottom: 12px; border-radius: 18px; text-decoration: none; color: #fff;
+    background: rgba(26,11,6,.55); border: 1px solid rgba(255,210,31,.35); backdrop-filter: blur(6px); box-shadow: 0 6px 0 rgba(26,11,6,.45);
+    transition: transform .15s, box-shadow .15s, border-color .15s; text-align: left; }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 9px 0 rgba(26,11,6,.45), 0 0 24px rgba(255,210,31,.35); border-color: var(--c); }
+  a.card:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(26,11,6,.45); }
+  .ic { flex: 0 0 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: #fff; }
+  .ic svg { width: 28px; height: 28px; }
+  .ic.tt { background: #000; } .ic.yt { background: #fff; } .ic.fb { background: #fff; }
+  .meta { flex: 1; min-width: 0; }
+  .meta small { display: block; font-size: 12px; color: var(--c); font-weight: 600; }
+  .meta strong { display: block; font-size: 17px; font-weight: 600; line-height: 1.25; }
+  .meta em { display: block; font-style: normal; font-size: 12.5px; opacity: .8; }
+  .btn { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--ink);
+    background: linear-gradient(180deg, #ffe45c, var(--c)); box-shadow: 0 3px 0 #b88a00; }
+  .shop { margin-top: 22px; padding: 18px; border-radius: 18px; text-align: left; background: rgba(26,11,6,.6); border: 1px dashed rgba(255,210,31,.6); }
+  .shop h2 { font-size: 18px; font-weight: 600; } .shop p { font-size: 14px; opacity: .88; margin: 4px 0 12px; }
+  .shop a { display: inline-block; padding: 8px 18px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 600; text-decoration: none; }
+  footer { margin-top: 28px; font-size: 13px; opacity: .75; }
+</style>
+</head>
+<body>
+<div class="rings"></div>
+<div class="dots" id="dots"></div>
+<main>
+  <div class="avatar"><img src="avatar.jpg" alt="ไอ เอฟ"></div>
+  <h1>ไอ <b>เอฟ</b></h1>
+  <div class="tag">คลิปไวรัล • เกมดัง • การ์ตูนฮีโร่บ้านนอก</div>
+  <p class="sub">ลงคลิปใหม่ทุกวัน กดติดตามไว้ ไม่พลาดเรื่องดัง</p>
+
+  <div class="head"><span>ติดตาม ไอ เอฟ</span><small>6 ช่องทาง</small></div>
+
+  <a class="card" href="https://www.tiktok.com/@aefcom4" target="_blank" rel="noopener">
+    <span class="ic tt"><svg viewBox="0 0 48 48"><path fill="#25F4EE" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z" transform="translate(-1.2 -1)"/><path fill="#FE2C55" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z" transform="translate(1.2 1)"/><path fill="#fff" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z"/></svg></span>
+    <span class="meta"><small>TikTok</small><strong>@aefcom4</strong><em>คลิปสั้นมาใหม่ทุกวัน</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card" href="https://www.youtube.com/channel/UCEBmubemSCiXw6bNTWy1L3w?sub_confirmation=1" target="_blank" rel="noopener">
+    <span class="ic yt"><svg viewBox="0 0 48 48"><rect x="3" y="10" width="42" height="28" rx="9" fill="#FF0000"/><path d="M20 17.5v13l11-6.5z" fill="#fff"/></svg></span>
+    <span class="meta"><small>YouTube</small><strong>ไอ เอฟ</strong><em>Shorts ไวรัล GTA 6 • Roblox • สตรีมเมอร์</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card" href="https://www.facebook.com/104367312461839" target="_blank" rel="noopener">
+    <span class="ic fb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#1877F2"/><path fill="#fff" d="M26.6 41V28.6h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.5-.1-2-.2-3.7-.2-3.7 0-6.2 2.2-6.2 6.4v3.7h-4.2v4.9h4.2V41z"/></svg></span>
+    <span class="meta"><small>เพจ Facebook</small><strong>ฮีโร่บ้านนอก</strong><em>การ์ตูนปล่อยสมอง ลงทุกวัน 2 ทุ่ม</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card" href="https://www.facebook.com/aefcom" target="_blank" rel="noopener">
+    <span class="ic fb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#1877F2"/><path fill="#fff" d="M26.6 41V28.6h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.5-.1-2-.2-3.7-.2-3.7 0-6.2 2.2-6.2 6.4v3.7h-4.2v4.9h4.2V41z"/></svg></span>
+    <span class="meta"><small>เพจ Facebook</small><strong>AEF COM - ร้านคอมที่จริงใจ</strong><em>จัดสเปค ประกอบคอม ดูแลหลังการขาย</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card" href="https://www.facebook.com/614644325072772" target="_blank" rel="noopener">
+    <span class="ic fb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#1877F2"/><path fill="#fff" d="M26.6 41V28.6h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.5-.1-2-.2-3.7-.2-3.7 0-6.2 2.2-6.2 6.4v3.7h-4.2v4.9h4.2V41z"/></svg></span>
+    <span class="meta"><small>เพจ Facebook</small><strong>อัปเกรดชีวิตด้วย AI</strong><em>หุ้นเทค • สร้างรายได้จาก AI</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card" href="https://www.facebook.com/aef.ramoon/" target="_blank" rel="noopener">
+    <span class="ic fb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#1877F2"/><path fill="#fff" d="M26.6 41V28.6h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.5-.1-2-.2-3.7-.2-3.7 0-6.2 2.2-6.2 6.4v3.7h-4.2v4.9h4.2V41z"/></svg></span>
+    <span class="meta"><small>Facebook ส่วนตัว</small><strong>เอฟ</strong><em>คุยกับเอฟได้ที่นี่</em></span>
+    <span class="btn">+ เพิ่มเพื่อน</span>
+  </a>
+
+  <div class="shop">
+    <h2>🖥️ อยากได้คอมเล่นเกมสักเครื่อง?</h2>
+    <p>ทักแชทเพจ AEF COM จัดสเปคให้ฟรี ตามงบที่มี</p>
+    <a href="https://m.me/aefcom" target="_blank" rel="noopener">ทักแชทจัดสเปคฟรี</a>
+  </div>
+
+  <div class="shop">
+    <h2>🤝 ติดต่องาน รีวิว สปอนเซอร์</h2>
+    <p>ทักข้อความหาเอฟทาง Facebook ได้เลย</p>
+    <a href="https://www.facebook.com/aef.ramoon/" target="_blank" rel="noopener">ติดต่อเอฟ</a>
+  </div>
+
+  <footer>© ไอ เอฟ • ขอบคุณที่ติดตามนะ</footer>
+</main>
+<script>
+  const d = document.getElementById('dots');
+  for (let i = 0; i < 18; i++) { const s = document.createElement('span'); const z = 3 + Math.random() * 6;
+    s.style.cssText = `left:${Math.random() * 100}vw;width:${z}px;height:${z}px;animation-duration:${9 + Math.random() * 10}s;animation-delay:${-Math.random() * 15}s`; d.appendChild(s); }
+</script>
+</body>
+</html>
