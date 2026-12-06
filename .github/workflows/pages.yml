@@ -36,7 +36,10 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Update latest clips" latest.js
-            git push
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              sleep 5
+            done || echo "could not save latest.js; publishing anyway"
           fi
       - name: Collect site files
         run: mkdir _site && cp index.html latest.js avatar.jpg og.jpg _site/
