@@ -5,7 +5,7 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/O7vDevidi0Q",
   "short": true,
   "published": "2026-12-06T14:00:15+00:00",
-  "views": 30
+  "views": 31
  },
  {
   "id": "GAMySU7xYKs",
