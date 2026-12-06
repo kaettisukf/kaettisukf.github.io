@@ -42,6 +42,7 @@
   a.card:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(26,11,6,.45); }
   .ic { flex: 0 0 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: #fff; }
   .ic svg { width: 28px; height: 28px; }
+  .ic.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
   .ic.tt { background: #000; } .ic.yt { background: #fff; } .ic.fb { background: #fff; }
   .meta { flex: 1; min-width: 0; }
   .meta small { display: block; font-size: 12px; color: var(--c); font-weight: 600; }
@@ -86,6 +87,7 @@
   a.card:nth-of-type(4) .btn, a.card:nth-of-type(4) .btn::after { animation-delay: 1.05s; }
   a.card:nth-of-type(5) .btn, a.card:nth-of-type(5) .btn::after { animation-delay: 1.4s; }
   a.card:nth-of-type(6) .btn, a.card:nth-of-type(6) .btn::after { animation-delay: 1.75s; }
+  a.card:nth-of-type(7) .btn, a.card:nth-of-type(7) .btn::after { animation-delay: 2.1s; }
   .hot { display: inline-block; margin-left: 6px; padding: 0 7px; line-height: 1.5; border-radius: 6px; font-size: 11px; font-weight: 800; color: #fff;
     background: linear-gradient(90deg, #ff1f3d, #ff8a00); animation: dot 1.2s steps(2) infinite; }
   .ic { transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
@@ -119,11 +121,17 @@
     <div class="stat"><b>20:00</b><span>ฮีโร่บ้านนอก</span></div>
   </div>
 
-  <div class="head"><span>ติดตาม ไอ เอฟ</span><small>6 ช่องทาง</small></div>
+  <div class="head"><span>ติดตาม ไอ เอฟ</span><small>7 ช่องทาง</small></div>
 
   <a class="card reveal" href="https://www.tiktok.com/@aefcom4" target="_blank" rel="noopener">
     <span class="ic tt"><svg viewBox="0 0 48 48"><path fill="#25F4EE" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z" transform="translate(-1.2 -1)"/><path fill="#FE2C55" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z" transform="translate(1.2 1)"/><path fill="#fff" d="M33.5 6c.6 4.6 3.4 8 7.9 8.6v5.2c-2.9.1-5.5-.8-7.9-2.4v11.4c0 7.4-5.8 12.4-12.3 12.4C14.6 41.2 9 36 9 28.9c0-7.6 6.6-12.9 14-11.8v5.6c-3.8-.9-8.3 1.7-8.3 6.2 0 3.6 2.9 6.6 6.5 6.6 3.9 0 6.6-2.8 6.6-7.1V6h5.7z"/></svg></span>
     <span class="meta"><small>TikTok <span class="hot">HOT</span></small><strong>@aefcom4</strong><em>คลิปสั้นมาใหม่ทุกวัน</em></span>
+    <span class="btn">+ ติดตาม</span>
+  </a>
+
+  <a class="card reveal" href="https://www.instagram.com/f.ksmj/" target="_blank" rel="noopener">
+    <span class="ic ig"><svg viewBox="0 0 48 48"><rect x="10" y="10" width="28" height="28" rx="8.5" fill="none" stroke="#fff" stroke-width="3.6"/><circle cx="24" cy="24" r="6.6" fill="none" stroke="#fff" stroke-width="3.6"/><circle cx="32.4" cy="15.6" r="2.2" fill="#fff"/></svg></span>
+    <span class="meta"><small>Instagram</small><strong>@f.ksmj</strong><em>รูป • สตอรี่ • ชีวิตเบื้องหลังของเอฟ</em></span>
     <span class="btn">+ ติดตาม</span>
   </a>
 
