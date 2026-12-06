@@ -23,7 +23,9 @@ OUT = Path(__file__).with_name("latest.js")
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en"})
+    # SOCS/CONSENT cookies skip YouTube's cookie-consent page that cloud servers often get
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en",
+                                               "Cookie": "SOCS=CAI; CONSENT=YES+1"})
     return urllib.request.urlopen(req, timeout=30).read()
 
 
@@ -47,8 +49,10 @@ def feed():
 def subs(old):
     """Read '6.21K subscribers' from the channel page; keep the old value if YouTube changes the page."""
     try:
-        html = get(f"https://www.youtube.com/channel/{CHANNEL}?hl=en").decode("utf-8", "replace")
+        html = get(f"https://www.youtube.com/channel/{CHANNEL}?hl=en&gl=US&persist_hl=1").decode("utf-8", "replace")
         m = re.search(r'"([\d.,]+)\s*([KM]?) subscribers"', html)
+        if not m:
+            print("subscriber count not found on page; page size", len(html), "title", re.findall(r"<title>([^<]*)", html)[:1])
         if m:
             n = float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[m.group(2)]
             return {"n": int(round(n)), "text": m.group(1) + m.group(2),
