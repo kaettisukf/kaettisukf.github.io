@@ -50,12 +50,13 @@ def subs(old):
     """Read '6.21K subscribers' from the channel page; keep the old value if YouTube changes the page."""
     try:
         html = get(f"https://www.youtube.com/channel/{CHANNEL}?hl=en&gl=US&persist_hl=1").decode("utf-8", "replace")
-        m = re.search(r'"([\d.,]+)\s*([KM]?) subscribers"', html)
+        m = re.search(r'"([\d.,]+)\s*(K|M|thousand|million)?\s*subscribers', html)
         if not m:
             print("subscriber count not found on page; page size", len(html), "title", re.findall(r"<title>([^<]*)", html)[:1])
         if m:
-            n = float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[m.group(2)]
-            return {"n": int(round(n)), "text": m.group(1) + m.group(2),
+            unit = {"K": "K", "thousand": "K", "M": "M", "million": "M"}.get(m.group(2) or "", "")
+            n = float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit]
+            return {"n": int(round(n)), "text": m.group(1) + unit,
                     "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     except Exception as e:  # network or page change: keep the last known count
         print("subscriber count not read:", e)
