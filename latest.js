@@ -1,4 +1,4 @@
-window.LATEST = [
+window.FEED = [
  {
   "id": "O7vDevidi0Q",
   "title": "สปีดทัวร์เอเชีย 13 ประเทศ มีไทยด้วย! ✈️",
@@ -48,3 +48,5 @@ window.LATEST = [
   "views": 100
  }
 ];
+window.LATEST = window.FEED.slice(0, 6);
+window.SUBS = {"n": 6210, "text": "6.21K", "at": "2026-12-06T14:48:40+00:00"};
