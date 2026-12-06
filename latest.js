@@ -21,7 +21,7 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
   "short": true,
   "published": "2026-12-06T09:00:11+00:00",
-  "views": 131
+  "views": 132
  },
  {
   "id": "7ZNqrf5NprE",
@@ -29,7 +29,7 @@ window.LATEST = [
   "url": "https://www.youtube.com/shorts/7ZNqrf5NprE",
   "short": true,
   "published": "2026-12-06T05:00:38+00:00",
-  "views": 71
+  "views": 72
  },
  {
   "id": "6en4Qz4ClH8",
