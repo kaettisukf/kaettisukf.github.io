@@ -109,6 +109,24 @@
     border: 2px solid var(--c); font-weight: 600; transition: translate .35s cubic-bezier(.3,1.5,.5,1); }
   .toast.on { translate: -50% 0; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+  .latest { margin-top: 26px; text-align: left; }
+  .latest .head { margin-top: 0; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .clip { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 12px; overflow: hidden; color: #fff; text-decoration: none;
+    background: #2a0a04; border: 1px solid rgba(255,210,31,.3); box-shadow: 0 4px 0 rgba(26,11,6,.45); transition: transform .2s; }
+  .clip:hover { transform: translateY(-3px) scale(1.02); }
+  .clip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.02); }
+  .clip::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, transparent 30%, transparent 45%, rgba(0,0,0,.9) 100%); }
+  .clip .t { position: absolute; z-index: 1; left: 6px; right: 6px; bottom: 6px; font-size: 11.5px; line-height: 1.3; font-weight: 600;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .clip .v { position: absolute; z-index: 1; top: 6px; left: 6px; padding: 0 6px; border-radius: 6px; font-size: 11px; font-weight: 600; background: rgba(0,0,0,.6); }
+  .clip .v.new { background: #ff1f3d; animation: dot 1.2s steps(2) infinite; }
+  .clip .pl { position: absolute; z-index: 1; top: 50%; left: 50%; translate: -50% -50%; width: 38px; height: 38px; border-radius: 50%;
+    background: rgba(255,0,0,.85); display: grid; place-items: center; opacity: .9; transition: scale .2s; }
+  .clip:hover .pl { scale: 1.15; }
+  .clip .pl::before { content: ''; margin-left: 3px; border-left: 12px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+  .more { display: block; margin-top: 10px; text-align: center; color: var(--c); font-weight: 600; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -189,11 +207,34 @@
     <a href="https://www.facebook.com/aef.ramoon/" target="_blank" rel="noopener">Facebook</a>
   </div>
 
+  <section class="latest reveal" id="latest" hidden>
+    <div class="head"><span>🔥 คลิปล่าสุด</span><small id="upd"></small></div>
+    <div class="grid" id="grid"></div>
+    <a class="more" href="https://www.youtube.com/channel/UCEBmubemSCiXw6bNTWy1L3w/shorts" target="_blank" rel="noopener">ดูคลิปทั้งหมดบน YouTube →</a>
+  </section>
+
   <button class="share reveal" id="share">📤 แชร์หน้านี้ให้เพื่อน</button>
 
   <footer>© ไอ เอฟ • ขอบคุณที่ติดตามนะ</footer>
 </main>
 <div class="toast" id="toast"></div>
+<script src="latest.js"></script>
+<script>
+  // คลิปล่าสุดจาก YouTube (latest.js อัปเดตเองทุกชั่วโมงบน GitHub)
+  (function () {
+    const L = window.LATEST || []; if (!L.length) return;
+    const ago = (iso) => { const m = (Date.now() - new Date(iso)) / 60000;
+      if (m < 60) return Math.max(1, Math.round(m)) + ' นาทีที่แล้ว'; if (m < 1440) return Math.round(m / 60) + ' ชม.ที่แล้ว'; return Math.round(m / 1440) + ' วันที่แล้ว'; };
+    const views = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + 'M วิว' : n >= 1e3 ? (n / 1e3).toFixed(1).replace('.0', '') + 'K วิว' : '';
+    const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    document.getElementById('grid').innerHTML = L.map((c) => { const v = views(c.views);
+      return `<a class="clip" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(c.title)}">
+        <img src="https://i.ytimg.com/vi/${encodeURIComponent(c.id)}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="v${v ? '' : ' new'}">${v || 'ใหม่'}</span><span class="pl"></span><span class="t">${esc(c.title)}</span></a>`; }).join('');
+    document.getElementById('upd').textContent = 'ลงล่าสุด ' + ago(L[0].published);
+    document.getElementById('latest').hidden = false;
+  })();
+</script>
 <script>
   const $ = (q) => document.querySelector(q);
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
