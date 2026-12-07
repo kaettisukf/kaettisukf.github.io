@@ -1,11 +1,43 @@
 window.FEED = [
  {
+  "id": "P_J-4aFm_eQ",
+  "title": "สปีดเปิดไลฟ์จีนบนขอบตึกเหนือเมฆ แล้วพูดจีนเองทั้งหมด! 😱",
+  "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
+  "short": true,
+  "published": "2026-12-07T14:00:37+00:00",
+  "views": 475
+ },
+ {
+  "id": "4Fe40iLwiq4",
+  "title": "GTA 6 ออกแล้ว Roblox ร้างจริงไหม? ตัวเลขจริงวันเปิดตัว 📊",
+  "url": "https://www.youtube.com/shorts/4Fe40iLwiq4",
+  "short": true,
+  "published": "2026-12-07T12:00:05+00:00",
+  "views": 2958
+ },
+ {
+  "id": "FvLqZkIq-LQ",
+  "title": "GTA 6 เปลี่ยนชุดได้ทุกที่ ไม่ต้องกลับบ้าน! 👕",
+  "url": "https://www.youtube.com/shorts/FvLqZkIq-LQ",
+  "short": true,
+  "published": "2026-12-07T09:00:35+00:00",
+  "views": 281
+ },
+ {
+  "id": "dF9xuVMgNgA",
+  "title": "สตรีมเมอร์เล่น GTA 6 จบ แต่ได้ตอนจบไม่เหมือนกันเลย 😱",
+  "url": "https://www.youtube.com/shorts/dF9xuVMgNgA",
+  "short": true,
+  "published": "2026-12-07T05:00:28+00:00",
+  "views": 7625
+ },
+ {
   "id": "T0Z-Vjwcn_U",
   "title": "สปีดมาไทยครั้งแรก ชนกำแพงวัด หลวงพี่ต้องออกมาเตือน! 🛺",
   "url": "https://www.youtube.com/shorts/T0Z-Vjwcn_U",
   "short": true,
   "published": "2026-12-07T00:00:10+00:00",
-  "views": 52
+  "views": 13656
  },
  {
   "id": "O7vDevidi0Q",
@@ -13,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/O7vDevidi0Q",
   "short": true,
   "published": "2026-12-06T14:00:15+00:00",
-  "views": 156
+  "views": 677
  },
  {
   "id": "GAMySU7xYKs",
@@ -21,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GAMySU7xYKs",
   "short": true,
   "published": "2026-12-06T12:00:33+00:00",
-  "views": 65
+  "views": 116
  },
  {
   "id": "TUW2nNLElrE",
@@ -29,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
   "short": true,
   "published": "2026-12-06T09:00:11+00:00",
-  "views": 1571
+  "views": 24700
  },
  {
   "id": "7ZNqrf5NprE",
@@ -37,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/7ZNqrf5NprE",
   "short": true,
   "published": "2026-12-06T05:00:38+00:00",
-  "views": 117
+  "views": 221
  },
  {
   "id": "6en4Qz4ClH8",
@@ -45,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6en4Qz4ClH8",
   "short": true,
   "published": "2026-12-06T00:00:17+00:00",
-  "views": 1967
+  "views": 3999
  },
  {
   "id": "ZMkrRJ80MQs",
@@ -53,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/ZMkrRJ80MQs",
   "short": true,
   "published": "2026-12-05T14:00:03+00:00",
-  "views": 159
+  "views": 236
  },
  {
   "id": "o3QsPcX84QA",
@@ -61,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/o3QsPcX84QA",
   "short": true,
   "published": "2026-12-05T12:00:01+00:00",
-  "views": 36812
+  "views": 42336
  },
  {
   "id": "qZ3dhsIzgPw",
@@ -69,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qZ3dhsIzgPw",
   "short": true,
   "published": "2026-12-05T09:00:06+00:00",
-  "views": 25684
+  "views": 26518
  },
  {
   "id": "E04Zr3LMKqY",
@@ -77,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/E04Zr3LMKqY",
   "short": true,
   "published": "2026-12-05T05:00:06+00:00",
-  "views": 5282
+  "views": 6477
  },
  {
   "id": "QtWrlV1gpOo",
@@ -85,40 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QtWrlV1gpOo",
   "short": true,
   "published": "2026-12-04T14:00:24+00:00",
-  "views": 94853
- },
- {
-  "id": "UpdOd5wEFgI",
-  "title": "เด็กที่แฮก GTA 6 โดนจำคุก 7 ปี แต่ออกจากศาลได้วันเดียวกัน!",
-  "url": "https://www.youtube.com/shorts/UpdOd5wEFgI",
-  "short": true,
-  "published": "2026-12-04T12:00:32+00:00",
-  "views": 10465
- },
- {
-  "id": "FBYO0T-mSCc",
-  "title": "เกม Roblox อายุ 9 ปี กลับมาเป็นอันดับ 1 อีกครั้ง!",
-  "url": "https://www.youtube.com/shorts/FBYO0T-mSCc",
-  "short": true,
-  "published": "2026-12-04T09:00:07+00:00",
-  "views": 7828
- },
- {
-  "id": "BpubfE4WeEU",
-  "title": "ใครชนะเงินราว 8 ล้านบาท ในฮังเกอร์เกมส์ของ MrBeast?",
-  "url": "https://www.youtube.com/shorts/BpubfE4WeEU",
-  "short": true,
-  "published": "2026-12-04T05:00:26+00:00",
-  "views": 6393
- },
- {
-  "id": "HyV7wzw0XJo",
-  "title": "สปีดประกาศแล้ว กำลังจะกลับมาไทย! เริ่มไลฟ์ 7 ธ.ค.",
-  "url": "https://www.youtube.com/shorts/HyV7wzw0XJo",
-  "short": true,
-  "published": "2026-12-04T00:00:01+00:00",
-  "views": 42034
+  "views": 99500
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6200, "text": "6.2K", "at": "2026-12-07T04:08:36+00:00"};
+window.SUBS = {"n": 6310, "text": "6.31K", "at": "2026-12-07T14:38:26+00:00"};
