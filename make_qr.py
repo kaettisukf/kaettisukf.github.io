@@ -84,7 +84,7 @@ def poster():
     bg.alpha_composite(q, (cx + 60, cy + 60))
     d = ImageDraw.Draw(bg)
     text(d, (W / 2, 2400), "kaettisukf.github.io", 110, (255, 255, 255), 8)
-    text(d, (W / 2, 2560), "TikTok • YouTube • Facebook • Instagram • LINE", 66, YEL, 5)
+    text(d, (W / 2, 2560), "TikTok • YouTube • Facebook", 66, YEL, 5)
     return bg.convert("RGB")
 
 
