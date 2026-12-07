@@ -5,7 +5,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
   "short": true,
   "published": "2026-12-07T14:00:37+00:00",
-  "views": 475
+  "views": 479
  },
  {
   "id": "4Fe40iLwiq4",
@@ -21,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/FvLqZkIq-LQ",
   "short": true,
   "published": "2026-12-07T09:00:35+00:00",
-  "views": 281
+  "views": 284
  },
  {
   "id": "dF9xuVMgNgA",
@@ -29,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/dF9xuVMgNgA",
   "short": true,
   "published": "2026-12-07T05:00:28+00:00",
-  "views": 7625
+  "views": 7626
  },
  {
   "id": "T0Z-Vjwcn_U",
@@ -53,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GAMySU7xYKs",
   "short": true,
   "published": "2026-12-06T12:00:33+00:00",
-  "views": 116
+  "views": 118
  },
  {
   "id": "TUW2nNLElrE",
@@ -61,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
   "short": true,
   "published": "2026-12-06T09:00:11+00:00",
-  "views": 24700
+  "views": 24763
  },
  {
   "id": "7ZNqrf5NprE",
@@ -69,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/7ZNqrf5NprE",
   "short": true,
   "published": "2026-12-06T05:00:38+00:00",
-  "views": 221
+  "views": 230
  },
  {
   "id": "6en4Qz4ClH8",
@@ -109,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/E04Zr3LMKqY",
   "short": true,
   "published": "2026-12-05T05:00:06+00:00",
-  "views": 6477
+  "views": 6470
  },
  {
   "id": "QtWrlV1gpOo",
@@ -121,4 +121,4 @@ window.FEED = [
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6310, "text": "6.31K", "at": "2026-12-07T14:38:26+00:00"};
+window.SUBS = {"n": 6310, "text": "6.31K", "at": "2026-12-07T14:39:08+00:00"};
