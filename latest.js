@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "e8s1i7Krsa4",
+  "title": "นักมายากลจีนใช้มือเปล่า ทำสปีดวิ่งหนีทั้งห้อง! 😱",
+  "url": "https://www.youtube.com/shorts/e8s1i7Krsa4",
+  "short": true,
+  "published": "2026-12-08T14:00:13+00:00",
+  "views": 2054
+ },
+ {
+  "id": "w9mfQYi4ad4",
+  "title": "ยิงสัตว์ใน Roblox ได้ไข่ 1 ใน 2,880 ออกมาเป็นตัวนี้! 😱",
+  "url": "https://www.youtube.com/shorts/w9mfQYi4ad4",
+  "short": true,
+  "published": "2026-12-08T12:00:15+00:00",
+  "views": 2844
+ },
+ {
   "id": "4VhD4taMmH0",
   "title": "MrBeast ให้เพื่อนเล่น GTA 6 ห้ามทำผิดกฎหมาย 100 ชั่วโมง ได้เท่าไหร่จ่ายจริง! 💰",
   "url": "https://www.youtube.com/shorts/4VhD4taMmH0",
   "short": true,
   "published": "2026-12-08T05:00:34+00:00",
-  "views": 335
+  "views": 18319
  },
  {
   "id": "P_J-4aFm_eQ",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
   "short": true,
   "published": "2026-12-07T14:00:37+00:00",
-  "views": 1537
+  "views": 6090
  },
  {
   "id": "4Fe40iLwiq4",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/4Fe40iLwiq4",
   "short": true,
   "published": "2026-12-07T12:00:05+00:00",
-  "views": 6820
+  "views": 44325
  },
  {
   "id": "FvLqZkIq-LQ",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/FvLqZkIq-LQ",
   "short": true,
   "published": "2026-12-07T09:00:35+00:00",
-  "views": 1157
+  "views": 1764
  },
  {
   "id": "dF9xuVMgNgA",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/dF9xuVMgNgA",
   "short": true,
   "published": "2026-12-07T05:00:28+00:00",
-  "views": 14333
+  "views": 18172
  },
  {
   "id": "T0Z-Vjwcn_U",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/T0Z-Vjwcn_U",
   "short": true,
   "published": "2026-12-07T00:00:10+00:00",
-  "views": 32249
+  "views": 44113
  },
  {
   "id": "O7vDevidi0Q",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/O7vDevidi0Q",
   "short": true,
   "published": "2026-12-06T14:00:15+00:00",
-  "views": 1075
+  "views": 2396
  },
  {
   "id": "GAMySU7xYKs",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GAMySU7xYKs",
   "short": true,
   "published": "2026-12-06T12:00:33+00:00",
-  "views": 127
+  "views": 535
  },
  {
   "id": "TUW2nNLElrE",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
   "short": true,
   "published": "2026-12-06T09:00:11+00:00",
-  "views": 26912
+  "views": 27935
  },
  {
   "id": "7ZNqrf5NprE",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/7ZNqrf5NprE",
   "short": true,
   "published": "2026-12-06T05:00:38+00:00",
-  "views": 286
+  "views": 303
  },
  {
   "id": "6en4Qz4ClH8",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6en4Qz4ClH8",
   "short": true,
   "published": "2026-12-06T00:00:17+00:00",
-  "views": 4618
+  "views": 5162
  },
  {
   "id": "ZMkrRJ80MQs",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/ZMkrRJ80MQs",
   "short": true,
   "published": "2026-12-05T14:00:03+00:00",
-  "views": 270
+  "views": 283
  },
  {
   "id": "o3QsPcX84QA",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/o3QsPcX84QA",
   "short": true,
   "published": "2026-12-05T12:00:01+00:00",
-  "views": 43755
- },
- {
-  "id": "qZ3dhsIzgPw",
-  "title": "ซ่อนจากสวาท 1 ชม. แบบ GTA 6 หกดาว ใครรอด?",
-  "url": "https://www.youtube.com/shorts/qZ3dhsIzgPw",
-  "short": true,
-  "published": "2026-12-05T09:00:06+00:00",
-  "views": 26541
- },
- {
-  "id": "E04Zr3LMKqY",
-  "title": "มิสเตอร์บีสต์ยืมถ้วยอาร์โนลด์มาให้ทายน้ำหนัก ผลคือ…",
-  "url": "https://www.youtube.com/shorts/E04Zr3LMKqY",
-  "short": true,
-  "published": "2026-12-05T05:00:06+00:00",
-  "views": 6524
+  "views": 46932
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6330, "text": "6.33K", "at": "2026-12-08T05:36:13+00:00"};
+window.SUBS = {"n": 6500, "text": "6.5K", "at": "2026-12-08T18:02:36+00:00"};
