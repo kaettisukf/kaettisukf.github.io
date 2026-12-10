@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "AvtDj2FM93A",
+  "title": "ในเมืองนี้ ใครร้องไห้ น้ำตาจะกลายเป็นเพชร 💎😭 แต่ผมร้องไม่เป็น",
+  "url": "https://www.youtube.com/shorts/AvtDj2FM93A",
+  "short": true,
+  "published": "2026-12-10T05:00:17+00:00",
+  "views": 786
+ },
+ {
+  "id": "YdDHsXyI2fk",
+  "title": "ในเมืองนี้ ทุกคนตื่นมาแบต 100% แต่ผมมีแค่ 1% 🔋😱",
+  "url": "https://www.youtube.com/shorts/YdDHsXyI2fk",
+  "short": true,
+  "published": "2026-12-10T00:00:34+00:00",
+  "views": 3197
+ },
+ {
   "id": "pDaIOShWHjY",
   "title": "สปีดเจอสาวจีนบนเรือ แต่เธอไม่ใช่คน?! 😱",
   "url": "https://www.youtube.com/shorts/pDaIOShWHjY",
   "short": true,
   "published": "2026-12-09T14:00:11+00:00",
-  "views": 2018
+  "views": 3311
  },
  {
   "id": "LyJkq_rcFg8",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/LyJkq_rcFg8",
   "short": true,
   "published": "2026-12-09T12:10:06+00:00",
-  "views": 8563
+  "views": 15855
  },
  {
   "id": "D0aWke0PUso",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D0aWke0PUso",
   "short": true,
   "published": "2026-12-09T09:00:31+00:00",
-  "views": 6576
+  "views": 13261
  },
  {
   "id": "e8s1i7Krsa4",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/e8s1i7Krsa4",
   "short": true,
   "published": "2026-12-08T14:00:13+00:00",
-  "views": 4762
+  "views": 5317
  },
  {
   "id": "w9mfQYi4ad4",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/w9mfQYi4ad4",
   "short": true,
   "published": "2026-12-08T12:00:15+00:00",
-  "views": 10110
+  "views": 10788
  },
  {
   "id": "4VhD4taMmH0",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/4VhD4taMmH0",
   "short": true,
   "published": "2026-12-08T05:00:34+00:00",
-  "views": 28231
+  "views": 29490
  },
  {
   "id": "P_J-4aFm_eQ",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
   "short": true,
   "published": "2026-12-07T14:00:37+00:00",
-  "views": 9890
+  "views": 11378
  },
  {
   "id": "4Fe40iLwiq4",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/4Fe40iLwiq4",
   "short": true,
   "published": "2026-12-07T12:00:05+00:00",
-  "views": 46986
+  "views": 47790
  },
  {
   "id": "FvLqZkIq-LQ",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/FvLqZkIq-LQ",
   "short": true,
   "published": "2026-12-07T09:00:35+00:00",
-  "views": 3384
+  "views": 3707
  },
  {
   "id": "dF9xuVMgNgA",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/dF9xuVMgNgA",
   "short": true,
   "published": "2026-12-07T05:00:28+00:00",
-  "views": 27359
+  "views": 29153
  },
  {
   "id": "T0Z-Vjwcn_U",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/T0Z-Vjwcn_U",
   "short": true,
   "published": "2026-12-07T00:00:10+00:00",
-  "views": 48373
+  "views": 58144
  },
  {
   "id": "O7vDevidi0Q",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/O7vDevidi0Q",
   "short": true,
   "published": "2026-12-06T14:00:15+00:00",
-  "views": 2760
+  "views": 2863
  },
  {
   "id": "GAMySU7xYKs",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GAMySU7xYKs",
   "short": true,
   "published": "2026-12-06T12:00:33+00:00",
-  "views": 758
- },
- {
-  "id": "TUW2nNLElrE",
-  "title": "GTA 6 ตัดทิ้ง! เทนนิส โรงหนัง ไม่ได้ไปต่อ 🎮",
-  "url": "https://www.youtube.com/shorts/TUW2nNLElrE",
-  "short": true,
-  "published": "2026-12-06T09:00:11+00:00",
-  "views": 35497
- },
- {
-  "id": "7ZNqrf5NprE",
-  "title": "ไค เซนาต จ่าย 2 หมื่นดอลลาร์ ซื้อชุดไอรอนแมน แต่ไม่ใช่ไอรอนแมน!? 🤖",
-  "url": "https://www.youtube.com/shorts/7ZNqrf5NprE",
-  "short": true,
-  "published": "2026-12-06T05:00:38+00:00",
-  "views": 316
+  "views": 868
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6600, "text": "6.6K", "at": "2026-12-09T17:47:52+00:00"};
+window.SUBS = {"n": 6700, "text": "6.7K", "at": "2026-12-10T07:31:27+00:00"};
