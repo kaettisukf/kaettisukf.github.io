@@ -1,11 +1,35 @@
 window.FEED = [
  {
+  "id": "Sxrum-_Pflw",
+  "title": "ในเมืองนี้ ทั้งเมืองตื่นแค่วันเดียว ทุกๆ 100 ปี 🌳",
+  "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
+  "short": true,
+  "published": "2026-12-12T09:00:37+00:00",
+  "views": 234
+ },
+ {
+  "id": "HS-jUInXdSw",
+  "title": "สปีดแข่งวิ่งกับหุ่นยนต์ที่เร็วที่สุดในโลก ใครชนะ?! 🤖🏃",
+  "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
+  "short": true,
+  "published": "2026-12-12T05:00:16+00:00",
+  "views": 2089
+ },
+ {
+  "id": "_nOX6hV9aEY",
+  "title": "ในเมืองนี้ ไม่มีใครเคยป่วยเลย เพราะเชื้อโรคส่งต่อกันได้ 🦠",
+  "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
+  "short": true,
+  "published": "2026-12-12T00:00:27+00:00",
+  "views": 1801
+ },
+ {
   "id": "shYQ1boYZEM",
   "title": "ในเมืองนี้ การ์ดจอเลือกเจ้าของเอง ทั้งที่ผมแค่มาซื้อเมาส์! 😂",
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 1122
+  "views": 1628
  },
  {
   "id": "qOBsR1gCxVA",
@@ -13,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
   "short": true,
   "published": "2026-12-11T12:00:07+00:00",
-  "views": 942
+  "views": 1632
  },
  {
   "id": "cZSqT6ZQ-tg",
@@ -21,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/cZSqT6ZQ-tg",
   "short": true,
   "published": "2026-12-10T12:00:24+00:00",
-  "views": 1385
+  "views": 1470
  },
  {
   "id": "AvtDj2FM93A",
@@ -29,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/AvtDj2FM93A",
   "short": true,
   "published": "2026-12-10T05:00:17+00:00",
-  "views": 2806
+  "views": 3115
  },
  {
   "id": "YdDHsXyI2fk",
@@ -37,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/YdDHsXyI2fk",
   "short": true,
   "published": "2026-12-10T00:00:34+00:00",
-  "views": 9605
+  "views": 11314
  },
  {
   "id": "pDaIOShWHjY",
@@ -45,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/pDaIOShWHjY",
   "short": true,
   "published": "2026-12-09T14:00:11+00:00",
-  "views": 5784
+  "views": 8543
  },
  {
   "id": "LyJkq_rcFg8",
@@ -53,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/LyJkq_rcFg8",
   "short": true,
   "published": "2026-12-09T12:10:06+00:00",
-  "views": 31783
+  "views": 31863
  },
  {
   "id": "D0aWke0PUso",
@@ -61,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D0aWke0PUso",
   "short": true,
   "published": "2026-12-09T09:00:31+00:00",
-  "views": 22393
+  "views": 22631
  },
  {
   "id": "e8s1i7Krsa4",
@@ -69,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/e8s1i7Krsa4",
   "short": true,
   "published": "2026-12-08T14:00:13+00:00",
-  "views": 7074
+  "views": 7391
  },
  {
   "id": "w9mfQYi4ad4",
@@ -77,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/w9mfQYi4ad4",
   "short": true,
   "published": "2026-12-08T12:00:15+00:00",
-  "views": 11145
+  "views": 11192
  },
  {
   "id": "4VhD4taMmH0",
@@ -85,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/4VhD4taMmH0",
   "short": true,
   "published": "2026-12-08T05:00:34+00:00",
-  "views": 32381
+  "views": 32806
  },
  {
   "id": "P_J-4aFm_eQ",
@@ -93,32 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
   "short": true,
   "published": "2026-12-07T14:00:37+00:00",
-  "views": 14239
- },
- {
-  "id": "4Fe40iLwiq4",
-  "title": "GTA 6 ออกแล้ว Roblox ร้างจริงไหม? ตัวเลขจริงวันเปิดตัว 📊",
-  "url": "https://www.youtube.com/shorts/4Fe40iLwiq4",
-  "short": true,
-  "published": "2026-12-07T12:00:05+00:00",
-  "views": 50617
- },
- {
-  "id": "FvLqZkIq-LQ",
-  "title": "GTA 6 เปลี่ยนชุดได้ทุกที่ ไม่ต้องกลับบ้าน! 👕",
-  "url": "https://www.youtube.com/shorts/FvLqZkIq-LQ",
-  "short": true,
-  "published": "2026-12-07T09:00:35+00:00",
-  "views": 4384
- },
- {
-  "id": "dF9xuVMgNgA",
-  "title": "สตรีมเมอร์เล่น GTA 6 จบ แต่ได้ตอนจบไม่เหมือนกันเลย 😱",
-  "url": "https://www.youtube.com/shorts/dF9xuVMgNgA",
-  "short": true,
-  "published": "2026-12-07T05:00:28+00:00",
-  "views": 29728
+  "views": 14402
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6850, "text": "6.85K", "at": "2026-12-11T17:56:47+00:00"};
+window.SUBS = {"n": 6900, "text": "6.9K", "at": "2026-12-12T09:20:57+00:00"};
