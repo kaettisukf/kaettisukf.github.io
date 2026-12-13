@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "VYJ7d7APXkc",
+  "title": "แอบเข้าคุกใน GTA 6 โดยไม่โดนจับ ทำได้จริง?! 🚨",
+  "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
+  "short": true,
+  "published": "2026-12-12T14:00:18+00:00",
+  "views": 2844
+ },
+ {
+  "id": "NWqZlljsHV8",
+  "title": "ในเมืองนี้ เด็กทุกคนเกิดมามือทองหรือมือเงิน ✨ แต่ผมเกิดมามือเปล่า",
+  "url": "https://www.youtube.com/shorts/NWqZlljsHV8",
+  "short": true,
+  "published": "2026-12-12T12:00:05+00:00",
+  "views": 2754
+ },
+ {
   "id": "Sxrum-_Pflw",
   "title": "ในเมืองนี้ ทั้งเมืองตื่นแค่วันเดียว ทุกๆ 100 ปี 🌳",
   "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
-  "views": 234
+  "views": 1777
  },
  {
   "id": "HS-jUInXdSw",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
   "short": true,
   "published": "2026-12-12T05:00:16+00:00",
-  "views": 2089
+  "views": 28823
  },
  {
   "id": "_nOX6hV9aEY",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
   "short": true,
   "published": "2026-12-12T00:00:27+00:00",
-  "views": 1801
+  "views": 3535
  },
  {
   "id": "shYQ1boYZEM",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 1628
+  "views": 3162
  },
  {
   "id": "qOBsR1gCxVA",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
   "short": true,
   "published": "2026-12-11T12:00:07+00:00",
-  "views": 1632
+  "views": 3020
  },
  {
   "id": "cZSqT6ZQ-tg",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/cZSqT6ZQ-tg",
   "short": true,
   "published": "2026-12-10T12:00:24+00:00",
-  "views": 1470
+  "views": 1583
  },
  {
   "id": "AvtDj2FM93A",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/AvtDj2FM93A",
   "short": true,
   "published": "2026-12-10T05:00:17+00:00",
-  "views": 3115
+  "views": 3394
  },
  {
   "id": "YdDHsXyI2fk",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/YdDHsXyI2fk",
   "short": true,
   "published": "2026-12-10T00:00:34+00:00",
-  "views": 11314
+  "views": 12296
  },
  {
   "id": "pDaIOShWHjY",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/pDaIOShWHjY",
   "short": true,
   "published": "2026-12-09T14:00:11+00:00",
-  "views": 8543
+  "views": 9599
  },
  {
   "id": "LyJkq_rcFg8",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/LyJkq_rcFg8",
   "short": true,
   "published": "2026-12-09T12:10:06+00:00",
-  "views": 31863
+  "views": 31907
  },
  {
   "id": "D0aWke0PUso",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D0aWke0PUso",
   "short": true,
   "published": "2026-12-09T09:00:31+00:00",
-  "views": 22631
+  "views": 22790
  },
  {
   "id": "e8s1i7Krsa4",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/e8s1i7Krsa4",
   "short": true,
   "published": "2026-12-08T14:00:13+00:00",
-  "views": 7391
+  "views": 7752
  },
  {
   "id": "w9mfQYi4ad4",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/w9mfQYi4ad4",
   "short": true,
   "published": "2026-12-08T12:00:15+00:00",
-  "views": 11192
- },
- {
-  "id": "4VhD4taMmH0",
-  "title": "MrBeast ให้เพื่อนเล่น GTA 6 ห้ามทำผิดกฎหมาย 100 ชั่วโมง ได้เท่าไหร่จ่ายจริง! 💰",
-  "url": "https://www.youtube.com/shorts/4VhD4taMmH0",
-  "short": true,
-  "published": "2026-12-08T05:00:34+00:00",
-  "views": 32806
- },
- {
-  "id": "P_J-4aFm_eQ",
-  "title": "สปีดเปิดไลฟ์จีนบนขอบตึกเหนือเมฆ แล้วพูดจีนเองทั้งหมด! 😱",
-  "url": "https://www.youtube.com/shorts/P_J-4aFm_eQ",
-  "short": true,
-  "published": "2026-12-07T14:00:37+00:00",
-  "views": 14402
+  "views": 11214
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 6900, "text": "6.9K", "at": "2026-12-12T09:20:57+00:00"};
+window.SUBS = {"n": 7070, "text": "7.07K", "at": "2026-12-13T01:56:22+00:00"};
