@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "CpTnneructc",
+  "title": "ในโลกนี้ วันที่ทะเลหายไป ต้องกลับขึ้นฝั่งก่อนพระอาทิตย์ตก! 🌊",
+  "url": "https://www.youtube.com/shorts/CpTnneructc",
+  "short": true,
+  "published": "2026-12-14T12:00:30+00:00",
+  "views": 2897
+ },
+ {
+  "id": "b4w49lMmyzg",
+  "title": "ในเมืองนี้ รถไอติมจะมาตอนเที่ยงคืน ห้ามกินคำที่สอง! 🍦",
+  "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
+  "short": true,
+  "published": "2026-12-14T00:00:22+00:00",
+  "views": 14208
+ },
+ {
   "id": "VA_4ItFGu70",
   "title": "GTA 6 ทำอะไรแล้วผิดกฎหมายจริง?! ลองมาแล้ว 43 ข้อ 🚔",
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 2001
+  "views": 19781
  },
  {
   "id": "UwOzXBNbtRc",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 1677
+  "views": 23887
  },
  {
   "id": "VYJ7d7APXkc",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 22368
+  "views": 28965
  },
  {
   "id": "NWqZlljsHV8",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/NWqZlljsHV8",
   "short": true,
   "published": "2026-12-12T12:00:05+00:00",
-  "views": 7371
+  "views": 8465
  },
  {
   "id": "Sxrum-_Pflw",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
-  "views": 2740
+  "views": 2891
  },
  {
   "id": "HS-jUInXdSw",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
   "short": true,
   "published": "2026-12-12T05:00:16+00:00",
-  "views": 50880
+  "views": 54217
  },
  {
   "id": "_nOX6hV9aEY",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
   "short": true,
   "published": "2026-12-12T00:00:27+00:00",
-  "views": 4467
+  "views": 4679
  },
  {
   "id": "shYQ1boYZEM",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 3750
+  "views": 3882
  },
  {
   "id": "qOBsR1gCxVA",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
   "short": true,
   "published": "2026-12-11T12:00:07+00:00",
-  "views": 3341
+  "views": 3496
  },
  {
   "id": "cZSqT6ZQ-tg",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/cZSqT6ZQ-tg",
   "short": true,
   "published": "2026-12-10T12:00:24+00:00",
-  "views": 1846
+  "views": 1909
  },
  {
   "id": "AvtDj2FM93A",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/AvtDj2FM93A",
   "short": true,
   "published": "2026-12-10T05:00:17+00:00",
-  "views": 3789
+  "views": 3810
  },
  {
   "id": "YdDHsXyI2fk",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/YdDHsXyI2fk",
   "short": true,
   "published": "2026-12-10T00:00:34+00:00",
-  "views": 13228
+  "views": 13321
  },
  {
   "id": "pDaIOShWHjY",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/pDaIOShWHjY",
   "short": true,
   "published": "2026-12-09T14:00:11+00:00",
-  "views": 9973
- },
- {
-  "id": "LyJkq_rcFg8",
-  "title": "ในเมืองนี้ ใครกินหมูปิ้งไม้สุดท้าย ต้องสู้กับยาย 🍢👵",
-  "url": "https://www.youtube.com/shorts/LyJkq_rcFg8",
-  "short": true,
-  "published": "2026-12-09T12:10:06+00:00",
-  "views": 32305
- },
- {
-  "id": "D0aWke0PUso",
-  "title": "แอบตาม NPC ใน GTA 6 ทั้งวัน โดนจับได้! 😱",
-  "url": "https://www.youtube.com/shorts/D0aWke0PUso",
-  "short": true,
-  "published": "2026-12-09T09:00:31+00:00",
-  "views": 22896
+  "views": 10127
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 7140, "text": "7.14K", "at": "2026-12-13T15:51:04+00:00"};
+window.SUBS = {"n": 7300, "text": "7.3K", "at": "2026-12-15T03:27:29+00:00"};
