@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "QHcyCkjFjdE",
+  "title": "ในเกมนี้ มีค้อนที่ไม่มีใครยกขึ้น แต่คนเลเวล 1 ดวงซวยที่สุดดันได้ไป! 🔨",
+  "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
+  "short": true,
+  "published": "2026-12-15T12:00:03+00:00",
+  "views": 2740
+ },
+ {
+  "id": "810KbnREVH4",
+  "title": "ในโลกนี้ ถ้าได้ยินเพลงรถไอติมตอนเที่ยงคืน ห้ามให้แม่เปิดประตู! 🍦",
+  "url": "https://www.youtube.com/shorts/810KbnREVH4",
+  "short": true,
+  "published": "2026-12-15T05:00:33+00:00",
+  "views": 2826
+ },
+ {
   "id": "CpTnneructc",
   "title": "ในโลกนี้ วันที่ทะเลหายไป ต้องกลับขึ้นฝั่งก่อนพระอาทิตย์ตก! 🌊",
   "url": "https://www.youtube.com/shorts/CpTnneructc",
   "short": true,
   "published": "2026-12-14T12:00:30+00:00",
-  "views": 2897
+  "views": 9026
  },
  {
   "id": "b4w49lMmyzg",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
   "short": true,
   "published": "2026-12-14T00:00:22+00:00",
-  "views": 14208
+  "views": 28744
  },
  {
   "id": "VA_4ItFGu70",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 19781
+  "views": 21046
  },
  {
   "id": "UwOzXBNbtRc",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 23887
+  "views": 24216
  },
  {
   "id": "VYJ7d7APXkc",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 28965
+  "views": 30884
  },
  {
   "id": "NWqZlljsHV8",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/NWqZlljsHV8",
   "short": true,
   "published": "2026-12-12T12:00:05+00:00",
-  "views": 8465
+  "views": 8998
  },
  {
   "id": "Sxrum-_Pflw",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
-  "views": 2891
+  "views": 2957
  },
  {
   "id": "HS-jUInXdSw",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
   "short": true,
   "published": "2026-12-12T05:00:16+00:00",
-  "views": 54217
+  "views": 55850
  },
  {
   "id": "_nOX6hV9aEY",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
   "short": true,
   "published": "2026-12-12T00:00:27+00:00",
-  "views": 4679
+  "views": 4752
  },
  {
   "id": "shYQ1boYZEM",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 3882
+  "views": 3979
  },
  {
   "id": "qOBsR1gCxVA",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
   "short": true,
   "published": "2026-12-11T12:00:07+00:00",
-  "views": 3496
+  "views": 3595
  },
  {
   "id": "cZSqT6ZQ-tg",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/cZSqT6ZQ-tg",
   "short": true,
   "published": "2026-12-10T12:00:24+00:00",
-  "views": 1909
+  "views": 1922
  },
  {
   "id": "AvtDj2FM93A",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/AvtDj2FM93A",
   "short": true,
   "published": "2026-12-10T05:00:17+00:00",
-  "views": 3810
- },
- {
-  "id": "YdDHsXyI2fk",
-  "title": "ในเมืองนี้ ทุกคนตื่นมาแบต 100% แต่ผมมีแค่ 1% 🔋😱",
-  "url": "https://www.youtube.com/shorts/YdDHsXyI2fk",
-  "short": true,
-  "published": "2026-12-10T00:00:34+00:00",
-  "views": 13321
- },
- {
-  "id": "pDaIOShWHjY",
-  "title": "สปีดเจอสาวจีนบนเรือ แต่เธอไม่ใช่คน?! 😱",
-  "url": "https://www.youtube.com/shorts/pDaIOShWHjY",
-  "short": true,
-  "published": "2026-12-09T14:00:11+00:00",
-  "views": 10127
+  "views": 3816
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 7300, "text": "7.3K", "at": "2026-12-15T03:27:29+00:00"};
+window.SUBS = {"n": 7420, "text": "7.42K", "at": "2026-12-16T00:11:48+00:00"};
