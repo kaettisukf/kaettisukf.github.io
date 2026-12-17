@@ -1,11 +1,19 @@
 window.FEED = [
  {
+  "id": "igkcBPUfNMM",
+  "title": "ผม 11 คน... แต่มีคนหนึ่งไม่ใช่ผม หาให้เจอ 👀็อกซ์ิ๊บื่องเล่าRoblox",
+  "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
+  "short": true,
+  "published": "2026-12-17T12:00:05+00:00",
+  "views": 1854
+ },
+ {
   "id": "kLWl14Z0pS0",
   "title": "โล่ปากเสีย ด่าบอสทั้งแมพ... แต่ยอมโดนลบแทนผม 🛡️็อกซ์ิ๊บื่องเล่าRoblox",
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 7494
+  "views": 10422
  },
  {
   "id": "QHcyCkjFjdE",
@@ -13,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 119067
+  "views": 119978
  },
  {
   "id": "810KbnREVH4",
@@ -21,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/810KbnREVH4",
   "short": true,
   "published": "2026-12-15T05:00:33+00:00",
-  "views": 8504
+  "views": 8550
  },
  {
   "id": "CpTnneructc",
@@ -29,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/CpTnneructc",
   "short": true,
   "published": "2026-12-14T12:00:30+00:00",
-  "views": 9890
+  "views": 9910
  },
  {
   "id": "b4w49lMmyzg",
@@ -37,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
   "short": true,
   "published": "2026-12-14T00:00:22+00:00",
-  "views": 30235
+  "views": 30271
  },
  {
   "id": "VA_4ItFGu70",
@@ -45,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 21751
+  "views": 21798
  },
  {
   "id": "UwOzXBNbtRc",
@@ -53,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 24676
+  "views": 24706
  },
  {
   "id": "VYJ7d7APXkc",
@@ -61,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 31977
+  "views": 32059
  },
  {
   "id": "NWqZlljsHV8",
@@ -69,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/NWqZlljsHV8",
   "short": true,
   "published": "2026-12-12T12:00:05+00:00",
-  "views": 9593
+  "views": 9599
  },
  {
   "id": "Sxrum-_Pflw",
@@ -77,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
-  "views": 3429
+  "views": 3430
  },
  {
   "id": "HS-jUInXdSw",
@@ -85,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
   "short": true,
   "published": "2026-12-12T05:00:16+00:00",
-  "views": 56623
+  "views": 56765
  },
  {
   "id": "_nOX6hV9aEY",
@@ -93,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
   "short": true,
   "published": "2026-12-12T00:00:27+00:00",
-  "views": 5039
+  "views": 5045
  },
  {
   "id": "shYQ1boYZEM",
@@ -101,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 4271
+  "views": 4278
  },
  {
   "id": "qOBsR1gCxVA",
@@ -109,16 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
   "short": true,
   "published": "2026-12-11T12:00:07+00:00",
-  "views": 3816
- },
- {
-  "id": "cZSqT6ZQ-tg",
-  "title": "ในเมืองนี้ ทุกคนมีสัตว์คู่ใจที่มีพลัง 🦁🔥 แต่ผมได้แมวขี้เกียจ 4 ตัว",
-  "url": "https://www.youtube.com/shorts/cZSqT6ZQ-tg",
-  "short": true,
-  "published": "2026-12-10T12:00:24+00:00",
-  "views": 2113
+  "views": 3822
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 7870, "text": "7.87K", "at": "2026-12-17T09:33:38+00:00"};
+window.SUBS = {"n": 7880, "text": "7.88K", "at": "2026-12-17T16:25:25+00:00"};
