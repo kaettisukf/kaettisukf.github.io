@@ -1,11 +1,19 @@
 window.FEED = [
  {
+  "id": "6bTQ3IJtnLA",
+  "title": "ทั้งตลาดหัวเราะใส่ผม… แต่ทุกเสียงหัวเราะ คือพลังดาบผม ⚔️็อกซ์ิ๊บ",
+  "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
+  "short": true,
+  "published": "2026-12-19T00:00:30+00:00",
+  "views": 1280
+ },
+ {
   "id": "igkcBPUfNMM",
   "title": "ผม 11 คน... แต่มีคนหนึ่งไม่ใช่ผม หาให้เจอ 👀็อกซ์ิ๊บื่องเล่าRoblox",
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 4764
+  "views": 4830
  },
  {
   "id": "kLWl14Z0pS0",
@@ -13,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 14258
+  "views": 14299
  },
  {
   "id": "QHcyCkjFjdE",
@@ -21,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 122038
+  "views": 122229
  },
  {
   "id": "810KbnREVH4",
@@ -45,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
   "short": true,
   "published": "2026-12-14T00:00:22+00:00",
-  "views": 30371
+  "views": 30373
  },
  {
   "id": "VA_4ItFGu70",
@@ -53,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 21874
+  "views": 21873
  },
  {
   "id": "UwOzXBNbtRc",
@@ -61,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 24743
+  "views": 24747
  },
  {
   "id": "VYJ7d7APXkc",
@@ -69,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 32462
+  "views": 32466
  },
  {
   "id": "NWqZlljsHV8",
@@ -77,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/NWqZlljsHV8",
   "short": true,
   "published": "2026-12-12T12:00:05+00:00",
-  "views": 9615
+  "views": 9617
  },
  {
   "id": "Sxrum-_Pflw",
@@ -85,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
-  "views": 3440
+  "views": 3442
  },
  {
   "id": "HS-jUInXdSw",
@@ -93,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
   "short": true,
   "published": "2026-12-12T05:00:16+00:00",
-  "views": 56891
+  "views": 56892
  },
  {
   "id": "_nOX6hV9aEY",
@@ -101,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
   "short": true,
   "published": "2026-12-12T00:00:27+00:00",
-  "views": 5053
+  "views": 5055
  },
  {
   "id": "shYQ1boYZEM",
@@ -109,16 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
   "short": true,
   "published": "2026-12-11T14:09:19+00:00",
-  "views": 4285
- },
- {
-  "id": "qOBsR1gCxVA",
-  "title": "ในเมืองนี้ เทพแมวเลือกเจ้าของได้ปีละคน 🐱✨ แต่มันเดินผ่านทุกคนมาหาผม",
-  "url": "https://www.youtube.com/shorts/qOBsR1gCxVA",
-  "short": true,
-  "published": "2026-12-11T12:00:07+00:00",
-  "views": 3829
+  "views": 4287
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 7900, "text": "7.9K", "at": "2026-12-18T22:41:18+00:00"};
+window.SUBS = {"n": 7900, "text": "7.9K", "at": "2026-12-19T01:58:21+00:00"};
