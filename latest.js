@@ -5,7 +5,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 45724
+  "views": 46009
  },
  {
   "id": "igkcBPUfNMM",
@@ -13,7 +13,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 7449
+  "views": 7573
  },
  {
   "id": "kLWl14Z0pS0",
@@ -21,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 17668
+  "views": 17778
  },
  {
   "id": "QHcyCkjFjdE",
@@ -29,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 127734
+  "views": 127818
  },
  {
   "id": "810KbnREVH4",
@@ -77,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 32621
+  "views": 32626
  },
  {
   "id": "NWqZlljsHV8",
@@ -121,4 +121,4 @@ window.FEED = [
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 8010, "text": "8.01K", "at": "2026-12-19T21:58:28+00:00"};
+window.SUBS = {"n": 8010, "text": "8.01K", "at": "2026-12-20T00:40:48+00:00"};
