@@ -1,11 +1,35 @@
 window.FEED = [
  {
+  "id": "D80b7SADDG4",
+  "title": "ประตูนี้ห้ามเปิด! กลอนมันอยู่ฝั่งเรา",
+  "url": "https://www.youtube.com/shorts/D80b7SADDG4",
+  "short": true,
+  "published": "2026-12-21T14:00:05+00:00",
+  "views": 1026
+ },
+ {
+  "id": "OM8B5XjpOUg",
+  "title": "ดาบเหรียญเดียว ชนะดาบร้อยล้าน็อกซ์ิ๊บื่องเล่าRoblox",
+  "url": "https://www.youtube.com/shorts/OM8B5XjpOUg",
+  "short": true,
+  "published": "2026-12-21T12:00:06+00:00",
+  "views": 1952
+ },
+ {
+  "id": "2BNb3rTtkpA",
+  "title": "เขาใช้ดาบที่ผมตี… มาประหารผม ⚔️็อกซ์ิ๊บื่องเล่าRoblox",
+  "url": "https://www.youtube.com/shorts/2BNb3rTtkpA",
+  "short": true,
+  "published": "2026-12-21T09:31:14+00:00",
+  "views": 6436
+ },
+ {
   "id": "6bTQ3IJtnLA",
   "title": "ทั้งตลาดหัวเราะใส่ผม… แต่ทุกเสียงหัวเราะ คือพลังดาบผม ⚔️็อกซ์ิ๊บ",
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 55947
+  "views": 57111
  },
  {
   "id": "igkcBPUfNMM",
@@ -13,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 8353
+  "views": 8472
  },
  {
   "id": "kLWl14Z0pS0",
@@ -21,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 18975
+  "views": 19171
  },
  {
   "id": "QHcyCkjFjdE",
@@ -29,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 129838
+  "views": 130280
  },
  {
   "id": "810KbnREVH4",
@@ -37,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/810KbnREVH4",
   "short": true,
   "published": "2026-12-15T05:00:33+00:00",
-  "views": 8667
+  "views": 8670
  },
  {
   "id": "CpTnneructc",
@@ -45,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/CpTnneructc",
   "short": true,
   "published": "2026-12-14T12:00:30+00:00",
-  "views": 10049
+  "views": 10051
  },
  {
   "id": "b4w49lMmyzg",
@@ -53,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
   "short": true,
   "published": "2026-12-14T00:00:22+00:00",
-  "views": 30479
+  "views": 30484
  },
  {
   "id": "VA_4ItFGu70",
@@ -61,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 21970
+  "views": 21983
  },
  {
   "id": "UwOzXBNbtRc",
@@ -69,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 24851
+  "views": 24881
  },
  {
   "id": "VYJ7d7APXkc",
@@ -77,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 32689
+  "views": 32707
  },
  {
   "id": "NWqZlljsHV8",
@@ -94,31 +118,7 @@ window.FEED = [
   "short": true,
   "published": "2026-12-12T09:00:37+00:00",
   "views": 3458
- },
- {
-  "id": "HS-jUInXdSw",
-  "title": "สปีดแข่งวิ่งกับหุ่นยนต์ที่เร็วที่สุดในโลก ใครชนะ?! 🤖🏃",
-  "url": "https://www.youtube.com/shorts/HS-jUInXdSw",
-  "short": true,
-  "published": "2026-12-12T05:00:16+00:00",
-  "views": 57014
- },
- {
-  "id": "_nOX6hV9aEY",
-  "title": "ในเมืองนี้ ไม่มีใครเคยป่วยเลย เพราะเชื้อโรคส่งต่อกันได้ 🦠",
-  "url": "https://www.youtube.com/shorts/_nOX6hV9aEY",
-  "short": true,
-  "published": "2026-12-12T00:00:27+00:00",
-  "views": 5077
- },
- {
-  "id": "shYQ1boYZEM",
-  "title": "ในเมืองนี้ การ์ดจอเลือกเจ้าของเอง ทั้งที่ผมแค่มาซื้อเมาส์! 😂",
-  "url": "https://www.youtube.com/shorts/shYQ1boYZEM",
-  "short": true,
-  "published": "2026-12-11T14:09:19+00:00",
-  "views": 4305
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 8030, "text": "8.03K", "at": "2026-12-21T01:03:47+00:00"};
+window.SUBS = {"n": 8120, "text": "8.12K", "at": "2026-12-21T16:48:33+00:00"};
