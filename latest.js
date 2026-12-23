@@ -1,11 +1,19 @@
 window.FEED = [
  {
+  "id": "0v2Jc267wZo",
+  "title": "โดนปาร์ตี้เลเวล 99 ไล่ออก แต่ของทุกชิ้นผมเป็นคนตี ⚔️็อกซ์ิ๊บ",
+  "url": "https://www.youtube.com/shorts/0v2Jc267wZo",
+  "short": true,
+  "published": "2026-12-23T00:00:33+00:00",
+  "views": 688
+ },
+ {
   "id": "D80b7SADDG4",
   "title": "ประตูนี้ห้ามเปิด! กลอนมันอยู่ฝั่งเรา",
   "url": "https://www.youtube.com/shorts/D80b7SADDG4",
   "short": true,
   "published": "2026-12-21T14:00:05+00:00",
-  "views": 2833
+  "views": 2942
  },
  {
   "id": "OM8B5XjpOUg",
@@ -13,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/OM8B5XjpOUg",
   "short": true,
   "published": "2026-12-21T12:00:06+00:00",
-  "views": 21060
+  "views": 21870
  },
  {
   "id": "2BNb3rTtkpA",
@@ -21,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/2BNb3rTtkpA",
   "short": true,
   "published": "2026-12-21T09:31:14+00:00",
-  "views": 17080
+  "views": 17307
  },
  {
   "id": "6bTQ3IJtnLA",
@@ -29,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 58522
+  "views": 58647
  },
  {
   "id": "igkcBPUfNMM",
@@ -37,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 8551
+  "views": 8561
  },
  {
   "id": "kLWl14Z0pS0",
@@ -45,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 19264
+  "views": 19272
  },
  {
   "id": "QHcyCkjFjdE",
@@ -53,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 131903
+  "views": 131974
  },
  {
   "id": "810KbnREVH4",
@@ -85,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 22010
+  "views": 22011
  },
  {
   "id": "UwOzXBNbtRc",
@@ -93,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
   "short": true,
   "published": "2026-12-13T12:00:29+00:00",
-  "views": 24896
+  "views": 24898
  },
  {
   "id": "VYJ7d7APXkc",
@@ -101,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VYJ7d7APXkc",
   "short": true,
   "published": "2026-12-12T14:00:18+00:00",
-  "views": 32721
+  "views": 32722
  },
  {
   "id": "NWqZlljsHV8",
@@ -110,15 +118,7 @@ window.FEED = [
   "short": true,
   "published": "2026-12-12T12:00:05+00:00",
   "views": 9646
- },
- {
-  "id": "Sxrum-_Pflw",
-  "title": "ในเมืองนี้ ทั้งเมืองตื่นแค่วันเดียว ทุกๆ 100 ปี 🌳",
-  "url": "https://www.youtube.com/shorts/Sxrum-_Pflw",
-  "short": true,
-  "published": "2026-12-12T09:00:37+00:00",
-  "views": 3463
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 8460, "text": "8.46K", "at": "2026-12-22T20:45:32+00:00"};
+window.SUBS = {"n": 8470, "text": "8.47K", "at": "2026-12-23T01:12:27+00:00"};
