@@ -1,11 +1,19 @@
 window.FEED = [
  {
+  "id": "8GHX-vyROQU",
+  "title": "ผมแตะอะไรก็พัง… แล้วแมวผมกำลังตกลงมา! 🐈ิ๊บ์ตูน",
+  "url": "https://www.youtube.com/shorts/8GHX-vyROQU",
+  "short": true,
+  "published": "2026-12-27T12:17:46+00:00",
+  "views": 1034
+ },
+ {
   "id": "qSxgh174T08",
   "title": "มังกรที่กากที่สุดในเกม แต่บอส LV.999 กลับถอยหนี! 🐉็อกซ์ิ๊บ",
   "url": "https://www.youtube.com/shorts/qSxgh174T08",
   "short": true,
   "published": "2026-12-25T12:00:31+00:00",
-  "views": 37138
+  "views": 38648
  },
  {
   "id": "GxOUU2Hylz0",
@@ -13,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GxOUU2Hylz0",
   "short": true,
   "published": "2026-12-24T00:00:01+00:00",
-  "views": 423801
+  "views": 465033
  },
  {
   "id": "0v2Jc267wZo",
@@ -21,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/0v2Jc267wZo",
   "short": true,
   "published": "2026-12-23T00:00:33+00:00",
-  "views": 111049
+  "views": 112580
  },
  {
   "id": "D80b7SADDG4",
@@ -29,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D80b7SADDG4",
   "short": true,
   "published": "2026-12-21T14:00:05+00:00",
-  "views": 6835
+  "views": 7056
  },
  {
   "id": "OM8B5XjpOUg",
@@ -37,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/OM8B5XjpOUg",
   "short": true,
   "published": "2026-12-21T12:00:06+00:00",
-  "views": 29659
+  "views": 29900
  },
  {
   "id": "2BNb3rTtkpA",
@@ -45,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/2BNb3rTtkpA",
   "short": true,
   "published": "2026-12-21T09:31:14+00:00",
-  "views": 35437
+  "views": 36298
  },
  {
   "id": "6bTQ3IJtnLA",
@@ -53,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 63744
+  "views": 63957
  },
  {
   "id": "igkcBPUfNMM",
@@ -61,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 10495
+  "views": 10626
  },
  {
   "id": "kLWl14Z0pS0",
@@ -69,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 20769
+  "views": 20861
  },
  {
   "id": "QHcyCkjFjdE",
@@ -77,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 133377
+  "views": 133477
  },
  {
   "id": "810KbnREVH4",
@@ -85,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/810KbnREVH4",
   "short": true,
   "published": "2026-12-15T05:00:33+00:00",
-  "views": 9457
+  "views": 9528
  },
  {
   "id": "CpTnneructc",
@@ -93,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/CpTnneructc",
   "short": true,
   "published": "2026-12-14T12:00:30+00:00",
-  "views": 10769
+  "views": 10851
  },
  {
   "id": "b4w49lMmyzg",
@@ -101,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/b4w49lMmyzg",
   "short": true,
   "published": "2026-12-14T00:00:22+00:00",
-  "views": 31122
+  "views": 31196
  },
  {
   "id": "VA_4ItFGu70",
@@ -109,16 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/VA_4ItFGu70",
   "short": true,
   "published": "2026-12-13T14:00:12+00:00",
-  "views": 22474
- },
- {
-  "id": "UwOzXBNbtRc",
-  "title": "สปีดตีปิงปองกับแชมป์โลก แบบไม่รู้ตัว?! 🏓😱",
-  "url": "https://www.youtube.com/shorts/UwOzXBNbtRc",
-  "short": true,
-  "published": "2026-12-13T12:00:29+00:00",
-  "views": 25267
+  "views": 22530
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 10600, "text": "10.6K", "at": "2026-12-27T00:31:19+00:00"};
+window.SUBS = {"n": 10800, "text": "10.8K", "at": "2026-12-27T14:22:22+00:00"};
