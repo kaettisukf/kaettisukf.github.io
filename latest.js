@@ -1,11 +1,27 @@
 window.FEED = [
  {
+  "id": "Nx2VHHcotyw",
+  "title": "ผมให้ AI ทำเกม Roblox ให้ 5 วันเปิดเล่นจริง แต่พังไป 3 เรื่อง",
+  "url": "https://www.youtube.com/watch?v=Nx2VHHcotyw",
+  "short": false,
+  "published": "2026-12-30T05:00:37+00:00",
+  "views": 80
+ },
+ {
+  "id": "TfnxflL-8L4",
+  "title": "ค้อนนี้หนักขึ้น 2 เท่าทุกเช้า… และผมห้ามวาง 🔨ิ๊บ์ตูนิเมชั่น",
+  "url": "https://www.youtube.com/shorts/TfnxflL-8L4",
+  "short": true,
+  "published": "2026-12-30T00:00:09+00:00",
+  "views": 41674
+ },
+ {
   "id": "G9YeeI8EwSQ",
   "title": "เขาแย่งค้อนผมไป… แล้วคุกเข่าขอให้เอาคืน 🔨ิ๊บ์ตูนิเมชั่น",
   "url": "https://www.youtube.com/shorts/G9YeeI8EwSQ",
   "short": true,
   "published": "2026-12-29T00:00:08+00:00",
-  "views": 35843
+  "views": 48188
  },
  {
   "id": "cQuNDN5dgH0",
@@ -13,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/watch?v=cQuNDN5dgH0",
   "short": false,
   "published": "2026-12-28T00:00:27+00:00",
-  "views": 113
+  "views": 130
  },
  {
   "id": "8GHX-vyROQU",
@@ -21,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/8GHX-vyROQU",
   "short": true,
   "published": "2026-12-27T12:17:46+00:00",
-  "views": 2917
+  "views": 3186
  },
  {
   "id": "qSxgh174T08",
@@ -29,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qSxgh174T08",
   "short": true,
   "published": "2026-12-25T12:00:31+00:00",
-  "views": 39610
+  "views": 39845
  },
  {
   "id": "GxOUU2Hylz0",
@@ -37,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GxOUU2Hylz0",
   "short": true,
   "published": "2026-12-24T00:00:01+00:00",
-  "views": 517110
+  "views": 528942
  },
  {
   "id": "0v2Jc267wZo",
@@ -45,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/0v2Jc267wZo",
   "short": true,
   "published": "2026-12-23T00:00:33+00:00",
-  "views": 114874
+  "views": 115062
  },
  {
   "id": "D80b7SADDG4",
@@ -53,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D80b7SADDG4",
   "short": true,
   "published": "2026-12-21T14:00:05+00:00",
-  "views": 7260
+  "views": 7308
  },
  {
   "id": "OM8B5XjpOUg",
@@ -61,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/OM8B5XjpOUg",
   "short": true,
   "published": "2026-12-21T12:00:06+00:00",
-  "views": 30210
+  "views": 30277
  },
  {
   "id": "2BNb3rTtkpA",
@@ -69,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/2BNb3rTtkpA",
   "short": true,
   "published": "2026-12-21T09:31:14+00:00",
-  "views": 36941
+  "views": 36985
  },
  {
   "id": "6bTQ3IJtnLA",
@@ -77,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 64129
+  "views": 64167
  },
  {
   "id": "igkcBPUfNMM",
@@ -85,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 10782
+  "views": 10809
  },
  {
   "id": "kLWl14Z0pS0",
@@ -93,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
   "short": true,
   "published": "2026-12-16T12:00:13+00:00",
-  "views": 20986
+  "views": 21009
  },
  {
   "id": "QHcyCkjFjdE",
@@ -101,24 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/QHcyCkjFjdE",
   "short": true,
   "published": "2026-12-15T12:00:03+00:00",
-  "views": 133585
- },
- {
-  "id": "810KbnREVH4",
-  "title": "ในโลกนี้ ถ้าได้ยินเพลงรถไอติมตอนเที่ยงคืน ห้ามให้แม่เปิดประตู! 🍦",
-  "url": "https://www.youtube.com/shorts/810KbnREVH4",
-  "short": true,
-  "published": "2026-12-15T05:00:33+00:00",
-  "views": 9605
- },
- {
-  "id": "CpTnneructc",
-  "title": "ในโลกนี้ วันที่ทะเลหายไป ต้องกลับขึ้นฝั่งก่อนพระอาทิตย์ตก! 🌊",
-  "url": "https://www.youtube.com/shorts/CpTnneructc",
-  "short": true,
-  "published": "2026-12-14T12:00:30+00:00",
-  "views": 10923
+  "views": 133602
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 11100, "text": "11.1K", "at": "2026-12-29T22:39:18+00:00"};
+window.SUBS = {"n": 11200, "text": "11.2K", "at": "2026-12-30T11:43:18+00:00"};
