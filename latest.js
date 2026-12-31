@@ -1,11 +1,19 @@
 window.FEED = [
  {
+  "id": "Hr2y22Wcxgc",
+  "title": "พลังเวทเป็น 0… แต่ผมต้องไปทวงเงินในโรงเรียนเวทมนตร์",
+  "url": "https://www.youtube.com/watch?v=Hr2y22Wcxgc",
+  "short": false,
+  "published": "2026-12-31T12:00:08+00:00",
+  "views": 8
+ },
+ {
   "id": "y6vuLsfb5Nw",
   "title": "พลังเวท 0 แต่ต้องสอบเข้าโรงเรียนเวทมนตร์ 🚪ิ๊บ์ตูนิเมชั่น",
   "url": "https://www.youtube.com/shorts/y6vuLsfb5Nw",
   "short": true,
   "published": "2026-12-31T00:00:11+00:00",
-  "views": 869
+  "views": 2068
  },
  {
   "id": "Nx2VHHcotyw",
@@ -13,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/watch?v=Nx2VHHcotyw",
   "short": false,
   "published": "2026-12-30T05:00:37+00:00",
-  "views": 1342
+  "views": 1992
  },
  {
   "id": "TfnxflL-8L4",
@@ -21,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/TfnxflL-8L4",
   "short": true,
   "published": "2026-12-30T00:00:09+00:00",
-  "views": 77193
+  "views": 86080
  },
  {
   "id": "G9YeeI8EwSQ",
@@ -29,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/G9YeeI8EwSQ",
   "short": true,
   "published": "2026-12-29T00:00:08+00:00",
-  "views": 54921
+  "views": 64330
  },
  {
   "id": "cQuNDN5dgH0",
@@ -37,7 +45,7 @@ window.FEED = [
   "url": "https://www.youtube.com/watch?v=cQuNDN5dgH0",
   "short": false,
   "published": "2026-12-28T00:00:27+00:00",
-  "views": 161
+  "views": 176
  },
  {
   "id": "8GHX-vyROQU",
@@ -45,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/8GHX-vyROQU",
   "short": true,
   "published": "2026-12-27T12:17:46+00:00",
-  "views": 3453
+  "views": 3848
  },
  {
   "id": "qSxgh174T08",
@@ -53,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qSxgh174T08",
   "short": true,
   "published": "2026-12-25T12:00:31+00:00",
-  "views": 40058
+  "views": 40214
  },
  {
   "id": "GxOUU2Hylz0",
@@ -61,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GxOUU2Hylz0",
   "short": true,
   "published": "2026-12-24T00:00:01+00:00",
-  "views": 539918
+  "views": 545188
  },
  {
   "id": "0v2Jc267wZo",
@@ -69,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/0v2Jc267wZo",
   "short": true,
   "published": "2026-12-23T00:00:33+00:00",
-  "views": 115157
+  "views": 115280
  },
  {
   "id": "D80b7SADDG4",
@@ -77,7 +85,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/D80b7SADDG4",
   "short": true,
   "published": "2026-12-21T14:00:05+00:00",
-  "views": 7382
+  "views": 7406
  },
  {
   "id": "OM8B5XjpOUg",
@@ -85,7 +93,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/OM8B5XjpOUg",
   "short": true,
   "published": "2026-12-21T12:00:06+00:00",
-  "views": 30346
+  "views": 30364
  },
  {
   "id": "2BNb3rTtkpA",
@@ -93,7 +101,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/2BNb3rTtkpA",
   "short": true,
   "published": "2026-12-21T09:31:14+00:00",
-  "views": 37070
+  "views": 37119
  },
  {
   "id": "6bTQ3IJtnLA",
@@ -101,7 +109,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/6bTQ3IJtnLA",
   "short": true,
   "published": "2026-12-19T00:00:30+00:00",
-  "views": 64233
+  "views": 64254
  },
  {
   "id": "igkcBPUfNMM",
@@ -109,16 +117,8 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/igkcBPUfNMM",
   "short": true,
   "published": "2026-12-17T12:00:05+00:00",
-  "views": 10868
- },
- {
-  "id": "kLWl14Z0pS0",
-  "title": "โล่ปากเสีย ด่าบอสทั้งแมพ... แต่ยอมโดนลบแทนผม 🛡️็อกซ์ิ๊บื่องเล่าRoblox",
-  "url": "https://www.youtube.com/shorts/kLWl14Z0pS0",
-  "short": true,
-  "published": "2026-12-16T12:00:13+00:00",
-  "views": 21052
+  "views": 10883
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 11300, "text": "11.3K", "at": "2026-12-31T00:58:22+00:00"};
+window.SUBS = {"n": 11300, "text": "11.3K", "at": "2026-12-31T16:14:10+00:00"};
