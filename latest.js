@@ -5,7 +5,7 @@ window.FEED = [
   "url": "https://www.youtube.com/watch?v=Hr2y22Wcxgc",
   "short": false,
   "published": "2026-12-31T12:00:08+00:00",
-  "views": 103
+  "views": 114
  },
  {
   "id": "y6vuLsfb5Nw",
@@ -13,7 +13,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/y6vuLsfb5Nw",
   "short": true,
   "published": "2026-12-31T00:00:11+00:00",
-  "views": 2428
+  "views": 2439
  },
  {
   "id": "Nx2VHHcotyw",
@@ -21,7 +21,7 @@ window.FEED = [
   "url": "https://www.youtube.com/watch?v=Nx2VHHcotyw",
   "short": false,
   "published": "2026-12-30T05:00:37+00:00",
-  "views": 4334
+  "views": 4399
  },
  {
   "id": "TfnxflL-8L4",
@@ -29,7 +29,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/TfnxflL-8L4",
   "short": true,
   "published": "2026-12-30T00:00:09+00:00",
-  "views": 97315
+  "views": 97686
  },
  {
   "id": "G9YeeI8EwSQ",
@@ -37,7 +37,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/G9YeeI8EwSQ",
   "short": true,
   "published": "2026-12-29T00:00:08+00:00",
-  "views": 67894
+  "views": 68081
  },
  {
   "id": "cQuNDN5dgH0",
@@ -53,7 +53,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/8GHX-vyROQU",
   "short": true,
   "published": "2026-12-27T12:17:46+00:00",
-  "views": 3911
+  "views": 3912
  },
  {
   "id": "qSxgh174T08",
@@ -61,7 +61,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/qSxgh174T08",
   "short": true,
   "published": "2026-12-25T12:00:31+00:00",
-  "views": 40326
+  "views": 40328
  },
  {
   "id": "GxOUU2Hylz0",
@@ -69,7 +69,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/GxOUU2Hylz0",
   "short": true,
   "published": "2026-12-24T00:00:01+00:00",
-  "views": 548656
+  "views": 548778
  },
  {
   "id": "0v2Jc267wZo",
@@ -77,7 +77,7 @@ window.FEED = [
   "url": "https://www.youtube.com/shorts/0v2Jc267wZo",
   "short": true,
   "published": "2026-12-23T00:00:33+00:00",
-  "views": 115378
+  "views": 115387
  },
  {
   "id": "D80b7SADDG4",
@@ -121,4 +121,4 @@ window.FEED = [
  }
 ];
 window.LATEST = window.FEED.slice(0, 6);
-window.SUBS = {"n": 11300, "text": "11.3K", "at": "2027-01-01T20:46:38+00:00"};
+window.SUBS = {"n": 11300, "text": "11.3K", "at": "2027-01-02T01:54:00+00:00"};
